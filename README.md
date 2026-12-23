@@ -2,6 +2,9 @@
 
 Site estático de leitura da Bíblia Sagrada na versão **NVI**, com o Antigo e o Novo Testamento. O projeto foi pensado para oferecer uma experiência de leitura leve, acessível e sem distrações publicitárias, com foco especial no público jovem.
 
+![Apresentação Bíblia Sagrada](imgs/readme1.png)
+
+
 ## Sobre o projeto
 
 - **Objetivo:** facilitar o acesso contínuo e gratuito aos textos bíblicos.
@@ -23,6 +26,8 @@ O projeto teve início em **27/09/2023** e foi lançado em **janeiro de 2024**.
 - **Compartilhamento de texto selecionado:** integração com o Sharect para compartilhar trechos em redes sociais, WhatsApp e X/Twitter.
 - **Páginas de conteúdo:** seções de como ler a Bíblia, dicas de livros, sobre o projeto e contato.
 - **Layout responsivo:** adaptação a diferentes tamanhos de tela.
+
+![Homepage Bíblia Sagrada](imgs/readme2.png)
 
 ## Tecnologias
 
